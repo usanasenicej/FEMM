@@ -1,0 +1,395 @@
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --background-color0: rgba(255, 255, 255, 1);
+  --background-color2: rgba(244, 247, 253, 1);
+  --bg-1c1d21: rgba(28, 29, 33, 1);
+  --bg-8181a5: rgba(129, 129, 165, 1);
+  --bg-ffffff: rgba(255, 255, 255, 1);
+  --body-large-body-large-400-font-family: "Poppins", Helvetica;
+  --body-large-body-large-400-font-size: 18px;
+  --body-large-body-large-400-font-style: normal;
+  --body-large-body-large-400-font-weight: 400;
+  --body-large-body-large-400-letter-spacing: 0px;
+  --body-large-body-large-400-line-height: 150%;
+  --body-large-body-large-600-font-family: "Poppins", Helvetica;
+  --body-large-body-large-600-font-size: 18px;
+  --body-large-body-large-600-font-style: normal;
+  --body-large-body-large-600-font-weight: 600;
+  --body-large-body-large-600-letter-spacing: 0px;
+  --body-large-body-large-600-line-height: 150%;
+  --body-large-font-family: "Lato", Helvetica;
+  --body-large-font-size: 14.220000267028809px;
+  --body-large-font-style: normal;
+  --body-large-font-weight: 400;
+  --body-large-letter-spacing: 0px;
+  --body-large-line-height: normal;
+  --body-medium-body-medium-400-font-family: "Poppins", Helvetica;
+  --body-medium-body-medium-400-font-size: 16px;
+  --body-medium-body-medium-400-font-style: normal;
+  --body-medium-body-medium-400-font-weight: 400;
+  --body-medium-body-medium-400-letter-spacing: 0px;
+  --body-medium-body-medium-400-line-height: 150%;
+  --body-medium-body-medium-500-font-family: "Poppins", Helvetica;
+  --body-medium-body-medium-500-font-size: 16px;
+  --body-medium-body-medium-500-font-style: normal;
+  --body-medium-body-medium-500-font-weight: 500;
+  --body-medium-body-medium-500-letter-spacing: 0px;
+  --body-medium-body-medium-500-line-height: 150%;
+  --body-medium-body-medium-600-font-family: "Poppins", Helvetica;
+  --body-medium-body-medium-600-font-size: 16px;
+  --body-medium-body-medium-600-font-style: normal;
+  --body-medium-body-medium-600-font-weight: 600;
+  --body-medium-body-medium-600-letter-spacing: 0px;
+  --body-medium-body-medium-600-line-height: 120.00000762939453%;
+  --body-small-body-small-400-font-family: "Poppins", Helvetica;
+  --body-small-body-small-400-font-size: 14px;
+  --body-small-body-small-400-font-style: normal;
+  --body-small-body-small-400-font-weight: 400;
+  --body-small-body-small-400-letter-spacing: 0px;
+  --body-small-body-small-400-line-height: 150%;
+  --body-small-body-small-500-font-family: "Poppins", Helvetica;
+  --body-small-body-small-500-font-size: 14px;
+  --body-small-body-small-500-font-style: normal;
+  --body-small-body-small-500-font-weight: 500;
+  --body-small-body-small-500-letter-spacing: 0px;
+  --body-small-body-small-500-line-height: 150%;
+  --body-XL-body-XL-500-font-family: "Poppins", Helvetica;
+  --body-XL-body-XL-500-font-size: 20px;
+  --body-XL-body-XL-500-font-style: normal;
+  --body-XL-body-XL-500-font-weight: 500;
+  --body-XL-body-XL-500-letter-spacing: 0px;
+  --body-XL-body-XL-500-line-height: 150%;
+  --brandingerror: rgba(234, 75, 72, 1);
+  --brandingsuccess-dark: rgba(44, 116, 47, 1);
+  --brandingwarning: rgba(255, 138, 0, 1);
+  --button-2-medium-15p-font-family: "Inter", Helvetica;
+  --button-2-medium-15p-font-size: 15px;
+  --button-2-medium-15p-font-style: normal;
+  --button-2-medium-15p-font-weight: 500;
+  --button-2-medium-15p-letter-spacing: 0px;
+  --button-2-medium-15p-line-height: normal;
+  --CAPS-LOCK-medium-caps-lock-font-family: "Poppins", Helvetica;
+  --CAPS-LOCK-medium-caps-lock-font-size: 14px;
+  --CAPS-LOCK-medium-caps-lock-font-style: normal;
+  --CAPS-LOCK-medium-caps-lock-font-weight: 500;
+  --CAPS-LOCK-medium-caps-lock-letter-spacing: 0.42px;
+  --CAPS-LOCK-medium-caps-lock-line-height: 100%;
+  --CAPS-LOCK-small-caps-lock-font-family: "Poppins", Helvetica;
+  --CAPS-LOCK-small-caps-lock-font-size: 12px;
+  --CAPS-LOCK-small-caps-lock-font-style: normal;
+  --CAPS-LOCK-small-caps-lock-font-weight: 500;
+  --CAPS-LOCK-small-caps-lock-letter-spacing: 0.36px;
+  --CAPS-LOCK-small-caps-lock-line-height: 100%;
+  --drop-shadow: 0px 0px 4px 0px rgba(0, 0, 0, 0.15);
+  --general-shadow-01: 1px 1px 1px 0px rgba(16, 25, 52, 0.4);
+  --gray-scalegray-100: rgba(230, 230, 230, 1);
+  --gray-scalegray-200: rgba(204, 204, 204, 1);
+  --gray-scalegray-300: rgba(179, 179, 179, 1);
+  --gray-scalegray-400: rgba(153, 153, 153, 1);
+  --gray-scalegray-50: rgba(242, 242, 242, 1);
+  --gray-scalegray-500: rgba(128, 128, 128, 1);
+  --gray-scalegray-600: rgba(102, 102, 102, 1);
+  --gray-scalegray-700: rgba(77, 77, 77, 1);
+  --gray-scalegray-800: rgba(51, 51, 51, 1);
+  --gray-scalegray-900: rgba(26, 26, 26, 1);
+  --gray-scalewhite: rgba(255, 255, 255, 1);
+  --header-h1-font-family: "Lato", Helvetica;
+  --header-h1-font-size: 32px;
+  --header-h1-font-style: normal;
+  --header-h1-font-weight: 700;
+  --header-h1-letter-spacing: 0px;
+  --header-h1-line-height: 42px;
+  --heading-04-heading-04-400-font-family: "Poppins", Helvetica;
+  --heading-04-heading-04-400-font-size: 36px;
+  --heading-04-heading-04-400-font-style: normal;
+  --heading-04-heading-04-400-font-weight: 600;
+  --heading-04-heading-04-400-letter-spacing: 0px;
+  --heading-04-heading-04-400-line-height: 120.00000762939453%;
+  --icons-solid-18px-font-family: "la-solid-900", Helvetica;
+  --icons-solid-18px-font-size: 18px;
+  --icons-solid-18px-font-style: normal;
+  --icons-solid-18px-font-weight: 400;
+  --icons-solid-18px-letter-spacing: 0px;
+  --icons-solid-18px-line-height: normal;
+  --light-basic-typography-paragraph-small-font-family: "Public Sans", Helvetica;
+  --light-basic-typography-paragraph-small-font-size: 13px;
+  --light-basic-typography-paragraph-small-font-style: normal;
+  --light-basic-typography-paragraph-small-font-weight: 400;
+  --light-basic-typography-paragraph-small-letter-spacing: 0px;
+  --light-basic-typography-paragraph-small-line-height: 20px;
+  --light-button-2-button-default-font-family: "Public Sans", Helvetica;
+  --light-button-2-button-default-font-size: 15px;
+  --light-button-2-button-default-font-style: normal;
+  --light-button-2-button-default-font-weight: 500;
+  --light-button-2-button-default-letter-spacing: 0.4300000071525574px;
+  --light-button-2-button-default-line-height: normal;
+  --light-gray-gray-SM: 0px 2px 4px 0px rgba(165, 163, 174, 0.3);
+  --line-shadow: 0px 1px 0px 0px rgba(229, 229, 229, 1);
+  --main-color1: rgba(47, 102, 238, 1);
+  --neutral-colors100: rgba(255, 255, 255, 1);
+  --neutral-colors200: rgba(217, 225, 250, 1);
+  --neutral-colors300: rgba(233, 234, 243, 1);
+  --neutral-colors400: rgba(174, 185, 225, 1);
+  --neutral-colors600: rgba(11, 23, 57, 1);
+  --neutral-colors700: rgba(10, 19, 48, 1);
+  --neutral-colors800: rgba(8, 16, 40, 1);
+  --othergreen-50: rgba(5, 193, 104, 0.2);
+  --otherred-50: rgba(255, 90, 101, 0.2);
+  --outline-ececf2: rgba(236, 236, 242, 1);
+  --paragraph-small-font-family: "Mona-Sans", Helvetica;
+  --paragraph-small-font-size: 10px;
+  --paragraph-small-font-style: normal;
+  --paragraph-small-font-weight: 500;
+  --paragraph-small-letter-spacing: 0px;
+  --paragraph-small-line-height: 14px;
+  --primary-colorscolor-1: rgba(203, 60, 255, 1);
+  --sec-100: rgba(27, 112, 240, 1);
+  --secondary-100: rgba(233, 14, 80, 1);
+  --secondary-colorscolor-1: rgba(11, 23, 57, 1);
+  --secondary-colorscolor-4: rgba(52, 59, 79, 1);
+  --special-headings-display-4-font-family: "Mona-Sans", Helvetica;
+  --special-headings-display-4-font-size: 24px;
+  --special-headings-display-4-font-style: normal;
+  --special-headings-display-4-font-weight: 600;
+  --special-headings-display-4-letter-spacing: 0px;
+  --special-headings-display-4-line-height: 32px;
+  --stroke: rgba(230, 230, 230, 1);
+  --surfacebackground: rgba(244, 245, 249, 1);
+  --surfaceborder: rgba(219, 220, 222, 1);
+  --surfacewhite: rgba(255, 255, 255, 1);
+  --system-colorsgreen-300: rgba(20, 202, 116, 1);
+  --system-colorsred-300: rgba(255, 90, 101, 1);
+  --tags-badges-5e81f4-10: rgba(255, 255, 255, 1);
+  --text-100: rgba(35, 35, 35, 1);
+  --text-14px-bold-font-family: "Lato", Helvetica;
+  --text-14px-bold-font-size: 14px;
+  --text-14px-bold-font-style: normal;
+  --text-14px-bold-font-weight: 700;
+  --text-14px-bold-letter-spacing: 0px;
+  --text-14px-bold-line-height: 21px;
+  --text-14px-regular-font-family: "Lato", Helvetica;
+  --text-14px-regular-font-size: 14px;
+  --text-14px-regular-font-style: normal;
+  --text-14px-regular-font-weight: 400;
+  --text-14px-regular-letter-spacing: 0px;
+  --text-14px-regular-line-height: 21px;
+  --text-50: rgba(150, 150, 150, 1);
+  --text-single-100-medium-font-family: "Mona-Sans", Helvetica;
+  --text-single-100-medium-font-size: 12px;
+  --text-single-100-medium-font-style: normal;
+  --text-single-100-medium-font-weight: 500;
+  --text-single-100-medium-letter-spacing: 0px;
+  --text-single-100-medium-line-height: 14px;
+  --text-single-300-medium-font-family: "Mona-Sans", Helvetica;
+  --text-single-300-medium-font-size: 16px;
+  --text-single-300-medium-font-style: normal;
+  --text-single-300-medium-font-weight: 500;
+  --text-single-300-medium-letter-spacing: 0px;
+  --text-single-300-medium-line-height: 18px;
+  --themewhite: rgba(255, 255, 255, 1);
+  --title-h6-font-family: "Lato", Helvetica;
+  --title-h6-font-size: 16px;
+  --title-h6-font-style: normal;
+  --title-h6-font-weight: 500;
+  --title-h6-letter-spacing: 0px;
+  --title-h6-line-height: normal;
+  --typelight: rgba(137, 134, 141, 1);
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 224 71% 4%;
+    --foreground: 213 31% 91%;
+
+    --muted: 223 47% 11%;
+    --muted-foreground: 215.4 16.3% 56.9%;
+
+    --accent: 216 34% 17%;
+    --accent-foreground: 210 40% 98%;
+
+    --popover: 224 71% 4%;
+    --popover-foreground: 215 20.2% 65.1%;
+
+    --border: 216 34% 17%;
+    --input: 216 34% 17%;
+
+    --card: transparent;
+    --card-foreground: 213 31% 91%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 1.2%;
+
+    --secondary: 222.2 47.4% 11.2%;
+    --secondary-foreground: 210 40% 98%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 216 34% 17%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
